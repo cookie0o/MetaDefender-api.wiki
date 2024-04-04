@@ -53,7 +53,7 @@ from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 filepath = "your/file/path/ok.exe"
-output = MetaDefender_api.Fetch_analysis_result(filepath, key)
+output = MetaDefender_api.File_Scanning(filepath, key)
 
 print (output)
 
