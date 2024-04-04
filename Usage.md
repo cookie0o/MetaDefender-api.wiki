@@ -53,15 +53,17 @@ from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 filepath = "your/file/path/ok.exe"
-output = MetaDefender_api.File_Scanning(filepath, None, None, None, None, key)
+output = MetaDefender_api.File_Scanning(filepath, "", 1, 0, False, key)
 
 print (output)
 
-optional args:
+args:
+  filepath
   samplesharing=1
   privateprocessing=0
   return_with_results=True
   password=""
+  key
 ```
 
 
