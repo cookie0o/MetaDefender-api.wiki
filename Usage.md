@@ -9,7 +9,7 @@
 Response data see: [Documentation](https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#apikey-get)   
 *Example:*   
 ```
-from MetaDefender_api import MetaDefender_api
+from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 output = MetaDefender_api.Apikey_info(key)
@@ -22,7 +22,7 @@ print (output)
 Response data see: [Documentation](https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#getapikey-remaining-limits)   
 *Example:*   
 ```
-from MetaDefender_api import MetaDefender_api
+from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 output = MetaDefender_api.Apikey_remaining_limits(key)
@@ -35,7 +35,7 @@ print (output)
 Response data see: [Documentation](https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#file-lookupbydataid)   
 *Example:*   
 ```
-from MetaDefender_api import MetaDefender_api
+from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 dataId   = "ZTE2MTIyNkhKeGs5WElSNHhIMVFGLVlUYk85LQ"
@@ -49,7 +49,7 @@ print (output)
 Response data see: [Documentation](https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#file-upload)   
 *Example:*   
 ```
-from MetaDefender_api import MetaDefender_api
+from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 filepath = "your/file/path/ok.exe"
@@ -69,7 +69,7 @@ optional args:
 Response data see: [Documentation](https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#hash-lookup)   
 *Example:*   
 ```
-from MetaDefender_api import MetaDefender_api
+from MetaDefender.api import MetaDefender_api
 
 key      = "1234ABC"
 hash     = "6A5C19D9FFE8804586E8F4C0DFCC66DE"
